@@ -1,0 +1,14 @@
+# Build outputs
+Build/
+*.efi
+*.obj
+*.o
+*.dll
+
+# QEMU images
+fd.img
+OVMF_VARS.fd
+
+# Python cache
+__pycache__/
+*.pyc
